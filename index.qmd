@@ -1,0 +1,264 @@
+---
+title: "Tracking global neurodevelopmental variation via conscious access to subtle pitch differences"
+subtitle: "APCV & EPC, 2026 - *Auditory Awareness* session"
+author: "-<br>Courtney B. Hilton"
+format:
+  revealjs:
+    theme: [default, styles.scss]
+    slide-number: true
+    chalkboard: true
+    center-title-slide: true
+    auto-stretch: false
+    template-partials:
+      - title-slide.html
+filters:
+  - slide-wrapper.lua
+title-slide-attributes:
+  data-background-color: "#000F46"
+  data-background-size: contain
+date: 2026-07-02
+date-format: long
+title-logo: "./media/logos/melb.png"
+---
+
+![](media/images/rotating-earth.gif){.abs-center width="40%"}
+
+------------------------------------------------------------------------
+
+![](media/images/map_demonstration.png){.abs-center width="100%"}
+
+------------------------------------------------------------------------
+
+![](media/images/usa_map.png){.abs-center width="70%"}
+
+------------------------------------------------------------------------
+
+![](media/images/uni_students.jpg){.abs-center width="80%"}
+
+------------------------------------------------------------------------
+
+![Henrich, Heine, Norenzayan, 2010, *BBS*](media/images/weird.png){.abs-center width="70%"}
+
+------------------------------------------------------------------------
+
+![Chiao & Cheon, 2010, *BBS*](media/images/weird-brains.png){.abs-center width="60%"}
+
+------------------------------------------------------------------------
+
+![Bethlehem, Seidlitz, White, et al., 2022 *Nature*](media/images/bethlehem.png){.abs-center width="80%"}
+
+
+------------------------------------------------------------------------
+
+![Kim et al., 2026, *Nature*](media/images/kim.png){.abs-center width="60%"}
+
+------------------------------------------------------------------------
+
+![7 Telsa MRI Scanner (\~\$14,000,000)](media/images/mri.avif){.abs-center width="80%"}
+
+------------------------------------------------------------------------
+
+![0.00 Telsa ruler (\$1.28)](media/images/ruler.jpg){.abs-center width="50%"}
+
+------------------------------------------------------------------------
+
+![Rodriguez-Martinez et al., 2020, *The Lancet*](media/images/height.png){.abs-center width="60%"}
+
+## introducing my new MRI machine... {.title-center .bit-smaller}
+
+------------------------------------------------------------------------
+
+![](media/images/piano1.png){.abs-center width="100%"}
+
+------------------------------------------------------------------------
+
+![](media/images/piano2.png){.abs-center width="100%"}
+
+------------------------------------------------------------------------
+
+![](media/images/piano3.png){.abs-center width="100%"}
+
+------------------------------------------------------------------------
+
+![](media/images/piano4.png){.abs-center width="100%"}
+
+---
+
+```{=html}
+{{< include td-demo.html >}}
+```
+
+------------------------------------------------------------------------
+
+![](media/images/td-game.png){.abs-center width="60%"}
+
+------------------------------------------------------------------------
+
+![](media/figures/participant_map.png){.abs-center width="100%"}
+
+## what can we do with this data? {.title-center}
+
+------------------------------------------------------------------------
+
+![](media/figures/fig2a.png){.abs-center width="70%"}
+
+------------------------------------------------------------------------
+
+![Bethlehem et al., 2022, *Nature*](media/images/brain-chart.png){.abs-center width="65%"}
+
+------------------------------------------------------------------------
+
+![](media/images/wm-trajectory.png){.abs-center width="70%"}
+
+------------------------------------------------------------------------
+
+![](media/figures/fig2b.png){.abs-center width="70%"}
+
+------------------------------------------------------------------------
+
+![](media/figures/fig2a.png){.abs-center width="70%"}
+
+------------------------------------------------------------------------
+
+![](media/figures/fig2c.png){.abs-center width="70%"}
+
+------------------------------------------------------------------------
+
+![](media/figures/fig2d.png){.abs-center width="70%"}
+
+------------------------------------------------------------------------
+
+![](media/figures/figure2.png){.abs-center width="90%"}
+
+
+## correlation != causation {.title-center}
+
+------------------------------------------------------------------------
+
+![](media/images/gender.png){.abs-center width="60%"}
+
+------------------------------------------------------------------------
+
+![](media/images/peak_comparison_blanked.png){.abs-center width="40%"}
+
+------------------------------------------------------------------------
+
+![](media/images/peak_comparison.png){.abs-center width="40%"}
+
+------------------------------------------------------------------------
+
+![Zugman et al., 2023, *PNAS*](media/images/zugman.png){.abs-center width="80%"}
+
+------------------------------------------------------------------------
+
+![](media/figures/countryGenderDiff.png){.abs-center width="60%"}
+
+## summarising... {.title-center}
+
+------------------------------------------------------------------------
+
+![](media/images/peretz2016.png){.abs-center width="80%"}
+
+------------------------------------------------------------------------
+
+![](media/images/peretz2016b.png){.abs-center width="80%"}
+
+------------------------------------------------------------------------
+
+![Dehaene et al., 1998, *PNAS*](media/images/gnw.png){.abs-center width="70%"}
+---
+
+![](media/images/rotating-earth.gif){.abs-center width="40%"}
+
+## thanks!!
+
+![](media/logos/arc.jpg){.abs-center width="50%"}
+
+---
+
+------------------------------------------------------------------------
+
+![](media/figures/figure1_c.png){.abs-center width="70%"}
+
+## why? {.title-center}
+
+------------------------------------------------------------------------
+
+![](media/images/spurious-correlation.webp){.abs-center width="90%"}
+
+------------------------------------------------------------------------
+
+![](media/images/pitch-to-brain-map.png){.abs-center width="90%"}
+
+------------------------------------------------------------------------
+
+![](media/images/hearing.png){.abs-center width="90%"}
+
+## pitch discrimination is not hearing
+
+![](media/figures/peripheral_auditory.png){.abs-center width="60%"}
+
+------------------------------------------------------------------------
+
+![](media/figures/proxy-identification.png){.abs-center width="100%"}
+
+------------------------------------------------------------------------
+
+![](media/images/charlie.webp){.abs-center width="70%"}
+
+::: quote-slide
+![](media/images/tanner.jpg)
+
+> “\[human growth\] reflects rather accurately the material and moral conditions of that society”
+>
+> — James Tanner
+:::
+
+
+---
+
+
+![](media/figures/language.png){.abs-center width="70%"}
+
+------------------------------------------------------------------------
+
+![](media/figures/ages.png){.abs-center width="60%"}
+
+------------------------------------------------------------------------
+
+![](media/figures/gender.png){.abs-center width="70%"}
+
+------------------------------------------------------------------------
+
+![](media/figures/musicLessons.png){.abs-center width="70%"}
+
+------------------------------------------------------------------------
+
+![](media/figures/education.png){.abs-center width="70%"}
+
+------------------------------------------------------------------------
+
+![](media/figures/education2.png){.abs-center width="70%"}
+
+------------------------------------------------------------------------
+
+![](media/figures/SES-map-height.png){.abs-center width="100%"}
+
+------------------------------------------------------------------------
+
+![](media/figures/SES-map-pitch.png){.abs-center width="100%"}
+
+------------------------------------------------------------------------
+
+![](media/figures/SES-map-hdi.png){.abs-center width="100%"}
+
+------------------------------------------------------------------------
+
+![](media/figures/SESplot.png){.abs-center width="60%"}
+
+```{=html}
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="research-program-viz.js"></script>
+<script type="text/javascript" src="zoomer.js"></script>
+<script type="text/javascript" src="audio_player.js"></script>
+```
